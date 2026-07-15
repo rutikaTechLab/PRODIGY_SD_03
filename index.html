@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Management System</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+<div class="logo">
+<i class="fa-solid fa-address-book"></i>
+<span>Contact Manager</span>
+</div>
+
+<div class="nav-right">
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+</div>
+</nav>
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+<h1>Contact Management System</h1>
+<p>
+Store, Edit and Manage your contacts professionally.
+</p>
+</header>
+
+
+<!-- ================= SEARCH ================= -->
+
+<section class="search-section">
+<div class="search-box">
+<i class="fa-solid fa-magnifying-glass"></i>
+<input
+type="text"
+id="search"
+placeholder="Search by name or phone..."
+>
+</div>
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<section class="stats">
+<div class="card">
+<i class="fa-solid fa-users"></i>
+<h2 id="totalContacts">0</h2>
+
+<p>Total Contacts</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-user-plus"></i>
+<h2 id="todayAdded">0</h2>
+<p>Added Today</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-envelope"></i>
+<h2 id="emailCount">0</h2>
+<p>Email Records</p>
+</div>
+</section>
+
+
+<!-- MAIN -->
+<div class="container">
+
+<!-- LEFT -->
+<div class="left-panel">
+<h2>
+<i class="fa-solid fa-user-plus"></i>
+Add New Contact
+</h2>
+
+<form id="contactForm">
+<div class="input-group">
+<label>Name</label>
+<input
+type="text"
+id="name"
+placeholder="Enter Full Name"
+required>
+</div>
+
+<div class="input-group">
+<label>Phone Number</label>
+<input
+type="tel"
+id="phone"
+placeholder="Enter Phone Number"
+required>
+</div>
+
+<div class="input-group">
+<label>Email Address</label>
+<input
+type="email"
+id="email"
+placeholder="Enter Email Address"
+required>
+</div>
+
+<button type="submit">
+<i class="fa-solid fa-plus"></i>
+Add Contact
+</button>
+</form>
+</div>
+
+<!-- RIGHT -->
+
+<div class="right-panel">
+<div class="table-header">
+
+<h2>
+<i class="fa-solid fa-address-card"></i>
+Contact List
+</h2>
+</div>
+
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Email</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="contactTable">
+
+
+<!-- JavaScript -->
+
+</tbody>
+</table>
+</div>
+</div>
+</div>
+
+<!-- ================= EDIT MODAL ================= -->
+
+<div class="modal" id="editModal">
+<div class="modal-content">
+<span class="close">
+&times;
+</span>
+
+<h2>Edit Contact</h2>
+<input
+type="text"
+id="editName"
+placeholder="Name">
+
+<input
+type="text"
+id="editPhone"
+placeholder="Phone">
+
+<input
+type="email"
+id="editEmail"
+placeholder="Email">
+
+<button id="updateBtn">
+Update Contact
+</button>
+</div>
+</div>
+
+<!-- ================= TOAST ================= -->
+
+<div id="toast">
+Contact Added Successfully
+</div>
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script src="script.js"></script>
+</body>
+</html>
